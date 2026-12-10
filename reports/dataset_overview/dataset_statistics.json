@@ -1,0 +1,75 @@
+{
+  "dataset": "CAMUS",
+  "paper_doi": "10.1109/TMI.2019.2900516",
+  "license": "CC BY-NC-SA 4.0",
+  "counting_units": {
+    "ef": "one record per patient, checked across views",
+    "image_quality": "one record per cine and view"
+  },
+  "splits": {
+    "train": {
+      "2CH": 400,
+      "cines": 800,
+      "frames": 15297,
+      "labeled_frames": 1600,
+      "4CH": 400,
+      "patients": 400
+    },
+    "val": {
+      "2CH": 50,
+      "cines": 100,
+      "frames": 1974,
+      "labeled_frames": 200,
+      "4CH": 50,
+      "patients": 50
+    },
+    "test": {
+      "2CH": 50,
+      "cines": 100,
+      "frames": 1961,
+      "labeled_frames": 200,
+      "4CH": 50,
+      "patients": 50
+    }
+  },
+  "total": {
+    "2CH": 500,
+    "cines": 1000,
+    "frames": 19232,
+    "labeled_frames": 2000,
+    "4CH": 500,
+    "patients": 500
+  },
+  "unlabeled_frames": 17232,
+  "frames_per_cine": {
+    "minimum": 10,
+    "maximum": 42,
+    "mean": 19.232
+  },
+  "ef_groups": {
+    "ge_50": 178,
+    "40_to_50": 164,
+    "lt_40": 158
+  },
+  "image_quality": {
+    "2CH": {
+      "Good": 217,
+      "Medium": 214,
+      "Poor": 69
+    },
+    "4CH": {
+      "Good": 288,
+      "Medium": 165,
+      "Poor": 47
+    }
+  },
+  "sequence_type": "half_sequence",
+  "verified_complete_cycles": 0,
+  "provenance": {
+    "manifest": "processed/camus_video/manifest.json",
+    "manifest_sha256": "4d52c0c803cae22177fac1a8447431810ef789edd967956e582b83dbbc3db2e3",
+    "case_and_config_files_checked": 2000,
+    "case_and_config_digest_sha256": "c04b6f66978c9283366930e2b92670f5e4bf8d4e85ed255789313be1511a3bc8",
+    "digest_rule": "sorted case ID; relative POSIX path then SHA-256 bytes for case JSON and view CFG"
+  }
+}
